@@ -141,7 +141,6 @@ function App() {
           </div>
         </div>
       </section>
-      </section>
 
       <section className="section projects-section" id="proyectos">
         <div className="container">
