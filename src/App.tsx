@@ -133,11 +133,14 @@ function App() {
             <p>Estoy formándome en Ingeniería Informática y cuento con el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma. He trabajado en proyectos de desarrollo, inteligencia artificial, WordPress, e-commerce y automatización.</p>
             <p>Me interesa incorporarme a un equipo donde pueda aprender, asumir responsabilidades y contribuir en proyectos reales, ya sea en desarrollo, cloud, DevOps, IA o sistemas.</p>
             <div className="facts">
-  <div><strong>8,38</strong><span>Nota media DAM</span></div>
-  <div><strong>8,7</strong><span>SMR · Premio al mejor expediente</span></div>
-  <div><strong>B2 / C1</strong><span>Inglés · Cambridge / Aptis</span></div>
-  <div><strong>AWS</strong><span>Formación SAA-C03</span></div>
-</div>
+              <div><strong>8,38</strong><span>Nota media DAM</span></div>
+              <div><strong>8,7</strong><span>SMR · Premio al mejor expediente</span></div>
+              <div><strong>B2 / C1</strong><span>Inglés · Cambridge / Aptis</span></div>
+              <div><strong>AWS</strong><span>Formación SAA-C03</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
       </section>
 
       <section className="section projects-section" id="proyectos">
