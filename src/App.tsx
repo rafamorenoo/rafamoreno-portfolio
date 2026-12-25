@@ -107,7 +107,17 @@ function App() {
         </div>
         <div className="hero-card">
           <div className="card-top"><span>PERFIL PROFESIONAL</span><span>01 / 04</span></div>
-          <div className="monogram">RM<span>_</span></div>
+          <img
+  src="/rafa.jpg"
+  alt="Rafa Moreno"
+  style={{
+    width: "220px",
+    height: "260px",
+    objectFit: "cover",
+    objectPosition: "center",
+    borderRadius: "14px"
+  }}
+/>
           <div className="card-bottom"><strong>Software · Cloud · IT</strong><span>Curiosidad técnica, mentalidad práctica.</span></div>
           <div className="orbit orbit-one" /><div className="orbit orbit-two" />
         </div>
