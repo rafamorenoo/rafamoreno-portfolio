@@ -104,7 +104,7 @@ function App() {
           <p className="hero-lead">Soy Rafa Moreno, estudiante de Ingeniería Informática y desarrollador con interés en software, cloud, DevOps, inteligencia artificial y sistemas.</p>
           <div className="hero-actions">
             <a className="button button-dark" href="#proyectos">Ver proyectos <ArrowUpRight size={17} /></a>
-            <a className="button button-light" href="/CV_Rafa_Moreno_Moreno.pdf" download>Descargar CV <Download size={17} /></a>
+            <a className="button button-light" href="/CV_Rafa_Moreno_Web.pdf" download>Descargar CV <Download size={17} /></a>
             <a className="button button-light" href="mailto:rafamorenoo2004@gmail.com">Contactar <ArrowUpRight size={17} /></a>
           </div>
           <div className="hero-meta"><span><MapPin size={15} /> Córdoba, España</span><span>Java · Python · Desarrollo web</span></div>
